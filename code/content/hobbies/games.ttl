@@ -2656,9 +2656,12 @@
 <https://harshp.com/hobbies/games/232> a hpcom:RenderedItem,
         hpcom:VideoGame,
         schema:VideoGame ;
+    hpcom:date-game-played "2026"^^xsd:int ;
     hpcom:game-id "232"^^xsd:int ;
     hpcom:game-owned-platform hpcom:Steam ;
-    hpcom:game-status hpcom:game-currently-playing ;
+    hpcom:game-platform-played hpcom:Linux ;
+    hpcom:game-status hpcom:game-played ;
+    schema:aggregatedRating hptag:Rating3 ;
     schema:author "Suspicious Developments" ;
     schema:dateCreated "2024"^^xsd:int ;
     schema:genre hpcom:strategy ;

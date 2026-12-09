@@ -365,12 +365,16 @@
         schema:Book ;
     hpcom:book_id hpcom:1018 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-currently-reading ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-11-24T10:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating5 ;
     schema:author "Andrzej Sapkowski" ;
     schema:dateCreated "1992"^^xsd:int ;
     schema:genre hpcom:BookFiction,
         hpcom:BookSciFi ;
     schema:name "Sword of Destiny" ;
+    schema:review "The second set of short stories set before the main storyline. There is world building, adventures, and some interesting forays into how the characters think and why they believe certain things. Was more depth than I had expected. "@en ;
     schema:url "https://harshp.com/hobbies/books/1018"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/1019> a hpcom:Book,
@@ -379,12 +383,16 @@
         schema:Book ;
     hpcom:book_id hpcom:1019 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-11-27T10:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating4 ;
     schema:author "Andrzej Sapkowski" ;
     schema:dateCreated "1994"^^xsd:int ;
     schema:genre hpcom:BookFiction,
         hpcom:BookSciFi ;
     schema:name "Blood of Elves" ;
+    schema:review "It wasn't action packed, or didn't have any big conclusions, or none of the other typical signs for a novel. But its the first book in the series, and as that it does a really good job of setting things up. There's a bit of everything, from action to investigation to discussion of politics and society and morality. Nice companion for the Witcher 3 playthrough because I also get some backstory for names and places that I just didn't know about. And the book makes me feel disgusted with the Netflix series even more."@en ;
     schema:url "https://harshp.com/hobbies/books/1019"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/102> a hpcom:Book,
@@ -408,7 +416,7 @@
         schema:Book ;
     hpcom:book_id hpcom:1020 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_status hpcom:book-currently-reading ;
     schema:author "Andrzej Sapkowski" ;
     schema:dateCreated "1995"^^xsd:int ;
     schema:genre hpcom:BookFiction,
@@ -2254,12 +2262,16 @@
         hpcom:RenderedItem,
         schema:Book ;
     hpcom:book_id hpcom:1124 ;
-    hpcom:book_status hpcom:book-currently-reading ;
+    hpcom:book_read_medium hpcom:EBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-11-29T23:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating3 ;
     schema:author "Ali Smith" ;
     schema:dateCreated "2026"^^xsd:int ;
     schema:genre hpcom:BookFiction ;
     schema:isPartOf hplist:DublinLibrary ;
     schema:name "Glyph" ;
+    schema:review "A sequel to Gliff, though set in modern times. This is a good book, but it just demanded so much that I couldn't really get into it unless I paid attention to each and every little thing. It also has a lot of modern events, like war in the middle east, or living amidst capitalism. But the story is still that of siblings and their world views. "@en ;
     schema:url "https://harshp.com/hobbies/books/1124"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/1125> a hpcom:Book,
@@ -2303,13 +2315,17 @@
         hpcom:RenderedItem,
         schema:Book ;
     hpcom:book_id hpcom:1127 ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_read_medium hpcom:EBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-01T02:15:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating3 ;
     schema:author "Cixin Liu" ;
     schema:dateCreated "2018"^^xsd:int ;
     schema:genre hpcom:BookFiction,
         hpcom:BookSciFi ;
     schema:isPartOf hplist:DublinLibrary ;
     schema:name "Ball Lightning" ;
+    schema:review "Hard sci-fi about a very cool and mysterious natural phenomenon. I remember enthralled with ball lightning when I was a kid and was trying to understand physics and lightning. The book contains a lot of clear details on the physics of things, even the fictional bits. This is Liu's forte and lends to enjoying the book. The characters and the plot seem out of place and maybe it's because of the simplistic fairy tale like pattern of Asian stories but here it just feels like a badly written play. Towards the end all things go haywire with war and politics and the story just sort of concludes there without any actual bearing on the path from earlier. Still nice to read. "@en ;
     schema:url "https://harshp.com/hobbies/books/1127"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/1128> a hpcom:Book,
@@ -2407,6 +2423,53 @@
         hpcom:BookSciFi ;
     schema:name "The Lady of the Lake" ;
     schema:url "https://harshp.com/hobbies/books/1133"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1134> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1134 ;
+    hpcom:book_read_medium hpcom:EBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-03T23:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating3 ;
+    schema:author "Blake Crouch" ;
+    schema:dateCreated "2025"^^xsd:int ;
+    schema:genre hpcom:BookFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "Famous" ;
+    schema:review "Something different from Blake Crouch - no magnamious twists, no crazy sci-fi tropes. Just a good old fashioned crazy man after something not usually done. The book is short, readable, and the ending is a nice bit of surprise in line with the rest of the book. Good read at the airport."@en ;
+    schema:url "https://harshp.com/hobbies/books/1134"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1135> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1135 ;
+    hpcom:book_read_medium hpcom:EBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-09T16:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating3 ;
+    schema:author "Selva Almada" ;
+    schema:dateCreated "2024"^^xsd:int ;
+    schema:genre hpcom:BookFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "Not a river" ;
+    schema:review "A short book (translated). The story is rather straightforward. The book is interesting because of the prose style - somewhere a mix between poetry and missing context single line single word paragraphs in the middle of a conversation. There is subtle observations and consideration of human characters. One good thing is that its short and to the point. It isn't dragged about just to cover some word limit."@en ;
+    schema:url "https://harshp.com/hobbies/books/1135"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1136> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1136 ;
+    hpcom:book_status hpcom:book-currently-reading ;
+    schema:author "Nathan H. Lents" ;
+    schema:dateCreated "2025"^^xsd:int ;
+    schema:genre hpcom:BookNonFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "The Sexual Evolution: How 500 Million Years of Sex, Gender, and Mating Shape Modern Relationships – What the Animal Kingdom Reveals About Diversity and Evolution" ;
+    schema:url "https://harshp.com/hobbies/books/1136"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/114> a hpcom:Book,
         hpcom:BookReading,
