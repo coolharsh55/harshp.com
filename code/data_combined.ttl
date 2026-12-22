@@ -3923,12 +3923,16 @@ book:1020 a hpcom:Book,
         schema:Book ;
     hpcom:book_id hpcom:1020 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-currently-reading ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-11-29T18:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating5 ;
     schema:author "Andrzej Sapkowski" ;
     schema:dateCreated "1995"^^xsd:int ;
     schema:genre hpcom:BookFiction,
         hpcom:BookSciFi ;
     schema:name "Time of Contempt" ;
+    schema:review "Book 2 of the Witcher saga, set in the time of war and as things have started boiling. There is adventure, politics, social disarray, and a lot of things that happen. Though it doesn't become apparent at first, the books do an excellent job of world building because I had already played the Witcher 3 game and read through some of the lore (and the TV show but that's a disgrace). So its easy to overlook just how much the books have. Easy decision to read through the series."@en ;
     schema:url "https://harshp.com/hobbies/books/1020"^^xsd:anyURI .
 
 book:1021 a hpcom:Book,
@@ -3937,12 +3941,16 @@ book:1021 a hpcom:Book,
         schema:Book ;
     hpcom:book_id hpcom:1021 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-04T23:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating5 ;
     schema:author "Andrzej Sapkowski" ;
     schema:dateCreated "1996"^^xsd:int ;
     schema:genre hpcom:BookFiction,
         hpcom:BookSciFi ;
     schema:name "Baptism of Fire" ;
+    schema:review "Book 3 of the Witcher saga. Things get heated. While the really bigger plot hasn't taken off yet, the stories really show the difficulties of the characters and the situations they are in. Not for the faint hearted."@en ;
     schema:url "https://harshp.com/hobbies/books/1021"^^xsd:anyURI .
 
 book:1022 a hpcom:Book,
@@ -3951,12 +3959,16 @@ book:1022 a hpcom:Book,
         schema:Book ;
     hpcom:book_id hpcom:1022 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-12T23:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating5 ;
     schema:author "Andrzej Sapkowski" ;
     schema:dateCreated "1997"^^xsd:int ;
     schema:genre hpcom:BookFiction,
         hpcom:BookSciFi ;
     schema:name "Tower of Swallows" ;
+    schema:review "Book 4 of the Witcher saga. The stories are getting to the big event. Its difficult to see how all stories might be finished as we're nearing the end of the series. But if anything, its a reflection of how well the world and the writing has been so far. "@en ;
     schema:url "https://harshp.com/hobbies/books/1022"^^xsd:anyURI .
 
 book:1023 a hpcom:Book,
@@ -5757,11 +5769,15 @@ book:1123 a hpcom:Book,
         schema:Book ;
     hpcom:book_id hpcom:1123 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-22T04:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating1 ;
     schema:author "Billie Host" ;
     schema:dateCreated "2026"^^xsd:int ;
     schema:genre hpcom:BookFiction ;
     schema:name "Splasher" ;
+    schema:review "This was supposed to be a good old fashioned slasher, and seemed like a fun way to pass the time. The start was right in this direction. Then the writing never got any better, the plot became as predictable and cliche as any old stories that were lazy ideas, and the writing and characters seemed to fit a young adult novel better than what it seemed tro be on the cover. Disappointed."@en ;
     schema:url "https://harshp.com/hobbies/books/1123"^^xsd:anyURI .
 
 book:1124 a hpcom:Book,
@@ -5898,7 +5914,7 @@ book:1131 a hpcom:Book,
         schema:Book ;
     hpcom:book_id hpcom:1131 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_status hpcom:book-currently-reading ;
     schema:author "Daniel Kehlmann" ;
     schema:dateCreated "2023"^^xsd:int ;
     schema:genre hpcom:BookFiction ;
@@ -5923,12 +5939,16 @@ book:1133 a hpcom:Book,
         schema:Book ;
     hpcom:book_id hpcom:1133 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-19T23:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating5 ;
     schema:author "Andrzej Sapkowski" ;
     schema:dateCreated "1999"^^xsd:int ;
     schema:genre hpcom:BookFiction,
         hpcom:BookSciFi ;
     schema:name "The Lady of the Lake" ;
+    schema:review "Book 5 of the Witcher saga. The one where it ends. Much larger than the others. There is so much world hopping and I wanted so much more from it. But then I was basing these expectations from playing Witcher 3, which came much later. While the ending was ambiguous which I thought was annoying, and not all threads were wrapped up, the overall story reached its mythical conclusion as a legend and the premise of the world was satisfied. The Witcher 3 felt more interesting after finishing this. Also I bought the first two games, so there's that. Always a good sign at the end of a series that you aren't tired of it."@en ;
     schema:url "https://harshp.com/hobbies/books/1133"^^xsd:anyURI .
 
 book:1134 a hpcom:Book,
@@ -5977,6 +5997,19 @@ book:1136 a hpcom:Book,
     schema:isPartOf list:DublinLibrary ;
     schema:name "The Sexual Evolution: How 500 Million Years of Sex, Gender, and Mating Shape Modern Relationships – What the Animal Kingdom Reveals About Diversity and Evolution" ;
     schema:url "https://harshp.com/hobbies/books/1136"^^xsd:anyURI .
+
+book:1137 a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1137 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "Andrzej Sapkowski" ;
+    schema:dateCreated "2013"^^xsd:int ;
+    schema:genre hpcom:BookFiction,
+        hpcom:BookSciFi ;
+    schema:name "Season of Storms" ;
+    schema:url "https://harshp.com/hobbies/books/1137"^^xsd:anyURI .
 
 book:114 a hpcom:Book,
         hpcom:BookReading,
@@ -37260,13 +37293,6 @@ list:thriller a hpcom:RenderedItem,
     schema:identifier "thriller"@en ;
     schema:name "Thrilling Thrillers"@en .
 
-hptag:Rating1 a hpcom:Rating,
-        hpcom:RenderedItem,
-        hpcom:Tag ;
-    schema:name "😠awful (1/5)"@en ;
-    schema:ratingValue "1"^^xsd:int ;
-    schema:url "https://harshp.com/tags/Rating1"^^xsd:anyURI .
-
 hptag:automation a hpcom:RenderedItem,
         hpcom:Tag ;
     schema:name "automation" ;
@@ -37278,6 +37304,13 @@ hptag:automation a hpcom:RenderedItem,
 <https://chrdebru.github.io/> a schema:Person ;
     schema:name "Christophe Debruyne" ;
     schema:url "https://chrdebru.github.io/"^^xsd:anyURI .
+
+hptag:Rating1 a hpcom:Rating,
+        hpcom:RenderedItem,
+        hpcom:Tag ;
+    schema:name "😠awful (1/5)"@en ;
+    schema:ratingValue "1"^^xsd:int ;
+    schema:url "https://harshp.com/tags/Rating1"^^xsd:anyURI .
 
 hptag:conference a hpcom:RenderedItem,
         hpcom:Tag ;
