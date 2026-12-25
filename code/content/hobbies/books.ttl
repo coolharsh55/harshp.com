@@ -2483,12 +2483,16 @@
         hpcom:RenderedItem,
         schema:Book ;
     hpcom:book_id hpcom:1136 ;
-    hpcom:book_status hpcom:book-currently-reading ;
+    hpcom:book_read_medium hpcom:EBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-23T14:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating4 ;
     schema:author "Nathan H. Lents" ;
     schema:dateCreated "2025"^^xsd:int ;
     schema:genre hpcom:BookNonFiction ;
     schema:isPartOf hplist:DublinLibrary ;
     schema:name "The Sexual Evolution: How 500 Million Years of Sex, Gender, and Mating Shape Modern Relationships – What the Animal Kingdom Reveals About Diversity and Evolution" ;
+    schema:review "A compendium of \"natural\" observations that relate to the animal and plant (and other) kingdoms tendencies to not follow \"human natural\" sex stereotypes. The book is detailed, and each encounter is presented with clear facts and arguments. The only limitation and hesitancy I found was the eagerness to assign cause or rationale to situations whereas we either are still figuring out and this is our best guess or there is additional evidence but its not presented here in the interest of keeping it light. Either way, this is a good book that rebutes the argument that sexual orientation and other characteristics claimed by puritans are not actually based in nature. And that nature instead allows for a broad and evolving spectrum of relationships."@en ;
     schema:url "https://harshp.com/hobbies/books/1136"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/1137> a hpcom:Book,
@@ -2503,6 +2507,36 @@
         hpcom:BookSciFi ;
     schema:name "Season of Storms" ;
     schema:url "https://harshp.com/hobbies/books/1137"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1138> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1138 ;
+    hpcom:book_read_medium hpcom:EBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-25T12:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating3 ;
+    schema:author "David Szalay" ;
+    schema:dateCreated "2025"^^xsd:int ;
+    schema:genre hpcom:BookFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "Flesh" ;
+    schema:review "An almost laconic character that stumbles through life flesh-first (hence the title). Rather than be emotionally and intellectually present, most interactions are done flesh-first (as in letting the body act). Yet, the book is very sparse on actual situations and conversations, and none of the actual life is presented except specific situations. Most of the big events happen outside the book. I guess the scenes presented are the ones that actually build the character. An interesting read but not memorable."@en ;
+    schema:url "https://harshp.com/hobbies/books/1138"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1139> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1139 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "David Szalay" ;
+    schema:dateCreated "2019"^^xsd:int ;
+    schema:genre hpcom:BookFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "Turbulence" ;
+    schema:url "https://harshp.com/hobbies/books/1139"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/114> a hpcom:Book,
         hpcom:BookReading,
@@ -2519,6 +2553,85 @@
     schema:isPartOf hplist:classics ;
     schema:name "The Adventures of Tom Sawyer" ;
     schema:url "https://harshp.com/hobbies/books/114"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1140> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1140 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "David Szalay" ;
+    schema:dateCreated "2016"^^xsd:int ;
+    schema:genre hpcom:BookFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "All That Man Is" ;
+    schema:url "https://harshp.com/hobbies/books/1140"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1141> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1141 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "Owen O'Kane" ;
+    schema:dateCreated "2025"^^xsd:int ;
+    schema:genre hpcom:BookNonFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "Addicted to Anxiety: How to Break the Habit" ;
+    schema:url "https://harshp.com/hobbies/books/1141"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1142> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1142 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "Jodi Wilson" ;
+    schema:dateCreated "2026"^^xsd:int ;
+    schema:genre hpcom:BookNonFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "A Brain That Breathes: Essential Habits for an Overwhelming World" ;
+    schema:url "https://harshp.com/hobbies/books/1142"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1143> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1143 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "Jake Humphrey, Damian Hughes" ;
+    schema:dateCreated "2026"^^xsd:int ;
+    schema:genre hpcom:BookNonFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "Micro-Habits: Tiny Changes That Supercharge High Performance" ;
+    schema:url "https://harshp.com/hobbies/books/1143"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1144> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1144 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "Ali Smith" ;
+    schema:dateCreated "2014"^^xsd:int ;
+    schema:genre hpcom:BookFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "How to Be Both" ;
+    schema:url "https://harshp.com/hobbies/books/1144"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1145> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1145 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "Hernan Diaz" ;
+    schema:dateCreated "2026"^^xsd:int ;
+    schema:genre hpcom:BookFiction,
+        hpcom:BookSciFi ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "Ply" ;
+    schema:url "https://harshp.com/hobbies/books/1145"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/115> a hpcom:Book,
         hpcom:BookReading,
