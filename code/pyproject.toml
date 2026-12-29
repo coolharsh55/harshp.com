@@ -11,4 +11,5 @@ dependencies = [
     "rdflib>=7.4.0",
     "rdflib-jsonld>=0.6.2",
     "requests>=2.34.2",
+    "xlsx2csv>=0.8.8",
 ]

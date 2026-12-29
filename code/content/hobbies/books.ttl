@@ -592,7 +592,7 @@
     hpcom:book_id hpcom:103 ;
     hpcom:book_read_medium hpcom:PhysicalBook ;
     hpcom:book_status hpcom:book-read ;
-    hpcom:date_book_read "1995-09-05T20:00:00"^^xsd:dateTime ;
+    hpcom:date_book_read "1995-09-05T19:59:59"^^xsd:dateTime ;
     schema:aggregatedRating hptag:Rating5 ;
     schema:author "Arthur Conan Doyle" ;
     schema:dateCreated "1908"^^xsd:int ;
@@ -673,11 +673,15 @@
         schema:Book ;
     hpcom:book_id hpcom:1034 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-currently-reading ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-26T08:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating4 ;
     schema:author "Brad Stone" ;
     schema:dateCreated "2022"^^xsd:int ;
     schema:genre hpcom:BookNonFiction ;
-    schema:name "Amazon Unbound" ;
+    schema:name "Amazon Unbound: Jeff Bezos and the Invention of a Global Empire" ;
+    schema:review "Thorogh history of Amazon's inception, through Bezos, and then the meteoric rise through various spheres of life. What I liked about this book was that it was fairly balanced. It gave an insight into why the company was successful so quickly, what made for good leadership and decisive actions, but also listed the various publicly known and not so well known flaws and harms that have been wrought. The ending was set much earlier than today, so it felt more like a recap documentary, but it is helpful to understand the company and its tendencies."@en ;
     schema:url "https://harshp.com/hobbies/books/1034"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/1035> a hpcom:Book,
@@ -2249,7 +2253,7 @@
         schema:Book ;
     hpcom:book_id hpcom:1122 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-to-read ;
+    hpcom:book_status hpcom:book-currently-reading ;
     schema:author "Caitlin Starling" ;
     schema:dateCreated "2025"^^xsd:int ;
     schema:genre hpcom:BookFiction ;
@@ -2407,11 +2411,15 @@
         schema:Book ;
     hpcom:book_id hpcom:1131 ;
     hpcom:book_owned_medium hpcom:PhysicalBook ;
-    hpcom:book_status hpcom:book-currently-reading ;
+    hpcom:book_read_medium hpcom:PhysicalBook ;
+    hpcom:book_status hpcom:book-read ;
+    hpcom:date_book_read "2026-12-29T13:00:00"^^xsd:dateTime ;
+    schema:aggregatedRating hptag:Rating3 ;
     schema:author "Daniel Kehlmann" ;
     schema:dateCreated "2023"^^xsd:int ;
     schema:genre hpcom:BookFiction ;
     schema:name "The Director" ;
+    schema:review "The premise is intriguing – a director gets pulled back in to Nazi Germany to do films. I thought there would be a lot of interesting stories, intellectual twists, and some sort of drama. But instead the book is more of a latent commentary on art and the artist and the struggle with following morality. It was still an interesting insight into the way of thinking for someone who only wants to do art (films) and the acceptance of evil in the face of it, no matter how reluctantly. But if I had known this was the primary premise I might not have picked it up alongside other thrillers and stories with difference. The writing is quite plain and the scenes have some sort of quiet point about them which you have to read between the lines. "@en ;
     schema:url "https://harshp.com/hobbies/books/1131"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/1132> a hpcom:Book,
@@ -2632,6 +2640,19 @@
     schema:isPartOf hplist:DublinLibrary ;
     schema:name "Ply" ;
     schema:url "https://harshp.com/hobbies/books/1145"^^xsd:anyURI .
+
+<https://harshp.com/hobbies/books/1146> a hpcom:Book,
+        hpcom:BookReading,
+        hpcom:RenderedItem,
+        schema:Book ;
+    hpcom:book_id hpcom:1146 ;
+    hpcom:book_status hpcom:book-to-read ;
+    schema:author "Omar El Akkad" ;
+    schema:dateCreated "2025"^^xsd:int ;
+    schema:genre hpcom:BookNonFiction ;
+    schema:isPartOf hplist:DublinLibrary ;
+    schema:name "One Day, Everyone Will Have Always Been Against This" ;
+    schema:url "https://harshp.com/hobbies/books/1146"^^xsd:anyURI .
 
 <https://harshp.com/hobbies/books/115> a hpcom:Book,
         hpcom:BookReading,

@@ -3,6 +3,7 @@
 from urllib import request
 from rdflib import Graph
 import csv
+from xlsx2csv import Xlsx2csv
 
 query_books = (
     (
@@ -121,8 +122,19 @@ def write_csv(header, query):
 
 
 def download_csv():
-    url = 'https://docs.google.com/spreadsheets/d/1wnivY54pgSOZ_r2tvJkpZuBbXRRYoV8zJxERBis-4zw/export?exportFormat=csv&format=csv&title=books'
-    request.urlretrieve(url, f'content/hobbies/books.csv')
+    # url = 'https://docs.google.com/spreadsheets/d/1wnivY54pgSOZ_r2tvJkpZuBbXRRYoV8zJxERBis-4zw/export?exportFormat=csv&format=csv&title=books'
+    # request.urlretrieve(url, f'content/hobbies/books.csv')
+    import platform
+    if platform.system() == "Linux":
+        filepath = "/home/harsh/Nextcloud/PERSONAL/RECORD/books.xlsx"
+    elif platform.system() == "Darwin":
+        filepath = "/Users/harsh/Nextcloud/PERSONAL/RECORD/books.xlsx"
+    else:
+        raise Exception("Unsupport operating system")
+    with Xlsx2csv(
+        filepath, outputencoding="utf-8", sheetname="books", skip_empty_lines=True) \
+        as xlsx2csv:
+      xlsx2csv.convert("content/hobbies/books.csv")
     print("CSV downloaded")
 
 
@@ -130,8 +142,13 @@ def write_ttl():
     with open(f'content/hobbies/books.csv') as fd:
         reader = csv.DictReader(fd)
         from collections import namedtuple
-        Book = namedtuple("Book", reader.fieldnames)
-        books = [Book(**row) for row in reader]
+        fields = (
+            "id", "name", "author", "date_created", 
+            "medium_owned", "medium_read", "status", 
+            "date_read", "rating", "genre", "list", "review", )
+        Book = namedtuple("Book", fields)
+        # books = [Book(**{k: v for k, v in row.items() if k in fields}) for row in reader]
+        books = [Book(*(row[field] for field in fields)) for row in reader]
     # print(books[0])
     g = Graph()
 
