@@ -1977,9 +1977,9 @@
     hpcom:tag hptag:FRIA ;
     hpcom:author_lead <https://harshp.com/me> ;
     hpcom:author_other <http://example.com/TyttiRintamaki> ;
-    schema:datePublished "2027-01-31T08:00:00"^^xsd:dateTime ;
+    schema:datePublished "2026-12-22T08:00:00"^^xsd:dateTime ;
     schema:publication <http://example.com/conferences/CLAIRvoyant2024> ;
-    schema:url ""^^xsd:anyURI ;
+    schema:url "https://ceur-ws.org/Vol-4368/paper5.pdf"^^xsd:anyURI ;
     schema:funder <http://example.com/ADAPT> ;
     hpcom:archived_version [ a hpcom:Link ; schema:name "harshp.com" ; schema:url "https://harshp.com/research/publications/074-FRIA-Tool-DPIA"^^xsd:anyURI ] ;
     hpcom:archived_version [ a hpcom:Link ; schema:name "OSF" ; schema:url "https://doi.org/10.31219/osf.io/538wy"^^xsd:anyURI ] ;
@@ -1989,7 +1989,6 @@
     hpcom:supplementary [ a hpcom:Link ; schema:name "repo" ; schema:url "https://github.com/marjiasdk/Healthcare-AI-Datasheet"^^xsd:anyURI ] ;
     #hpcom:supplementary <https://harshp.com/research/presentations#2024-CLAIRVoyant-FRIA-Tool-DPIA> ;
     hpcom:peer_reviewed true ;
-    schema:status "This was presented at the workshop in December 2024, however the organisers are yet to create the proceedings due to unknown reasons";
     hpcom:content [
         a hpcom:Content ;
         hpcom:contentFile "https://harshp.com/code/content/research/publications/074-FRIA-Tool-DPIA.html" ;
@@ -2006,9 +2005,9 @@
     hpcom:tag hptag:semantic-web ;
     hpcom:author_lead <http://example.com/TyttiRintamaki> ;
     hpcom:author_other <https://harshp.com/me> ;
-    schema:datePublished "2027-01-31T09:00:00"^^xsd:dateTime ;
+    schema:datePublished "2026-12-22T08:00:00"^^xsd:dateTime ;
     schema:publication <http://example.com/conferences/CLAIRvoyant2024> ;
-    schema:url ""^^xsd:anyURI ;
+    schema:url "https://ceur-ws.org/Vol-4368/paper6.pdf"^^xsd:anyURI ;
     schema:funder <http://example.com/ADAPT> ;
     hpcom:archived_version [ a hpcom:Link ; schema:name "harshp.com" ; schema:url "https://harshp.com/research/publications/075-FRIA-Ontology"^^xsd:anyURI ] ;
     hpcom:archived_version [ a hpcom:Link ; schema:name "OSF" ; schema:url "https://doi.org/10.31219/osf.io/tm74p"^^xsd:anyURI ] ;
@@ -2018,7 +2017,6 @@
     hpcom:supplementary [ a hpcom:Link ; schema:name "repo" ; schema:url "https://doi.org/10.48550/arXiv.2501.10391"^^xsd:anyURI ] ;
     #hpcom:supplementary <https://harshp.com/research/presentations#2024-CLAIRVoyant-FRIA-Ontology> ;
     hpcom:peer_reviewed true ;
-    schema:status "This was presented at the workshop in December 2024, however the organisers are yet to create the proceedings due to unknown reasons";
     hpcom:content [
         a hpcom:Content ;
         hpcom:contentFile "https://harshp.com/code/content/research/publications/075-FRIA-Ontology.html" ;
@@ -2437,5 +2435,30 @@
     hpcom:content [
         a hpcom:Content ;
         hpcom:contentFile "https://harshp.com/code/content/research/publications/90-policy-brief-ai-companions.html" ;
+        hpcom:contentFileFormat hpcom:formatHTML ;
+        ] .
+
+<https://harshp.com/research/publications/093-RT4RJ-RECITALS> a schema:ScholarlyArticle, hpcom:FullPaper, hpcom:RenderedItem ;
+    schema:name "From Legal Requirements to Executable Constraints: Semantic Modelling for Automated Compliance Assessment"@en ;
+    schema:description "Ontology design patterns for a Compliance Manager and operationalised via SHACL constraints"@en ;
+    hpcom:tag hptag:semantic-web ;
+    hpcom:tag hptag:GDPR ;
+    hpcom:tag hptag:DPV ;
+    hpcom:tag hptag:SHACL ;
+    hpcom:author_lead <http://example.com/BeyzaYaman> ;
+    hpcom:author_other ( <http://example.com/RuhiAnandFinn> <https://harshp.com/me> ) ;
+    schema:datePublished "2027-05-31T00:00:00"^^xsd:dateTime ;
+    schema:publication <http://example.com/workshops/RT4RJ2026> ;
+    schema:url ""^^xsd:anyURI ;
+    #hpcom:archived_version [ a hpcom:Link ; schema:name "TARA" ; schema:url "http://hdl.handle.net/2262/96757"^^xsd:anyURI ] ;
+    #hpcom:archived_version [ a hpcom:Link ; schema:name "zenodo" ; schema:url "https://doi.org/10.5281/zenodo.5111539"^^xsd:anyURI ] ;
+    #hpcom:supplementary [ a hpcom:Link ; schema:name "ODRL profile" ; schema:url "https://w3id.org/oac/"^^xsd:anyURI ] ;
+    #hpcom:supplementary [ a hpcom:Link ; schema:name "repo" ; schema:url "https://github.com/besteves4/odrl-access-control-profile"^^xsd:anyURI ] ;
+    #hpcom:supplementary <https://harshp.com/research/presentations#2021-ConsentW-Solid-ODRL-ACP> ;
+    hpcom:peer_reviewed true ;
+    hpcom:archived_version [ a hpcom:Link ; schema:name "harshp.com" ; schema:url "https://harshp.com/research/publications/093-RT4RJ-RECITALS"^^xsd:anyURI ] ;
+    hpcom:content [
+        a hpcom:Content ;
+        hpcom:contentFile "https://harshp.com/code/content/research/publications/093-RT4RJ-RECITALS.html" ;
         hpcom:contentFileFormat hpcom:formatHTML ;
         ] .

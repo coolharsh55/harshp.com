@@ -29849,7 +29849,7 @@ game:99 a hpcom:RenderedItem,
     schema:datePublished "2026-11-03T10:00:00"^^xsd:dateTime ;
     schema:description "A classification framework for GPAI models in scope of the AI Act"@en ;
     schema:identifier ""^^xsd:anyURI ;
-    schema:name "Draft 011: Conference paper Open Mirror Mirror on the wall, is this GPAI model in the AI Act's Scope at all?: Necessary clarifications for establishing regulatory certainty and mitigating evasion"@en ;
+    schema:name "Draft 011: Mirror Mirror on the wall, is this GPAI model in the AI Act's Scope at all?: Necessary clarifications for establishing regulatory certainty and mitigating evasion"@en ;
     schema:publication <http://example.com/working-draft> ;
     schema:url ""^^xsd:anyURI .
 
@@ -30602,13 +30602,12 @@ game:99 a hpcom:RenderedItem,
         hptag:DPIA,
         hptag:FRIA,
         hptag:GDPR ;
-    schema:datePublished "2027-01-31T08:00:00"^^xsd:dateTime ;
+    schema:datePublished "2026-12-22T08:00:00"^^xsd:dateTime ;
     schema:description "Interpreting the FRIA as a 5-step process where automated tools can apply for each step and how a DPIA can be reused in it"@en ;
     schema:funder <http://example.com/ADAPT> ;
     schema:name "Towards An Automated AI Act FRIA Tool That Can Reuse GDPR's DPIA"@en ;
     schema:publication <http://example.com/conferences/CLAIRvoyant2024> ;
-    schema:status "This was presented at the workshop in December 2024, however the organisers are yet to create the proceedings due to unknown reasons" ;
-    schema:url ""^^xsd:anyURI .
+    schema:url "https://ceur-ws.org/Vol-4368/paper5.pdf"^^xsd:anyURI .
 
 <https://harshp.com/research/publications/075-FRIA-Ontology> a hpcom:FullPaper,
         hpcom:RenderedItem,
@@ -30636,13 +30635,12 @@ game:99 a hpcom:RenderedItem,
         hptag:FRIA,
         hptag:GDPR,
         hptag:semantic-web ;
-    schema:datePublished "2027-01-31T09:00:00"^^xsd:dateTime ;
+    schema:datePublished "2026-12-22T08:00:00"^^xsd:dateTime ;
     schema:description "An ontology for creation and management of FRIA and use of automated tool in its various steps"@en ;
     schema:funder <http://example.com/ADAPT> ;
     schema:name "Developing an Ontology for AI Act Fundamental Rights Impact Assessments"@en ;
     schema:publication <http://example.com/conferences/CLAIRvoyant2024> ;
-    schema:status "This was presented at the workshop in December 2024, however the organisers are yet to create the proceedings due to unknown reasons" ;
-    schema:url ""^^xsd:anyURI .
+    schema:url "https://ceur-ws.org/Vol-4368/paper6.pdf"^^xsd:anyURI .
 
 <https://harshp.com/research/publications/076-Solid-GDPR-governance> a hpcom:FullPaper,
         hpcom:RenderedItem,
@@ -31053,6 +31051,28 @@ game:99 a hpcom:RenderedItem,
     schema:name "Policy Brief on AI Companions"@en ;
     schema:publication <http://example.com/AIAL> ;
     schema:url "https://aial.ie/research/publications/policy-brief-companions.pdf"^^xsd:anyURI .
+
+<https://harshp.com/research/publications/093-RT4RJ-RECITALS> a hpcom:FullPaper,
+        hpcom:RenderedItem,
+        schema:ScholarlyArticle ;
+    hpcom:archived_version [ a hpcom:Link ;
+            schema:name "harshp.com" ;
+            schema:url "https://harshp.com/research/publications/093-RT4RJ-RECITALS"^^xsd:anyURI ] ;
+    hpcom:author_lead <http://example.com/BeyzaYaman> ;
+    hpcom:author_other ( <http://example.com/RuhiAnandFinn> <https://harshp.com/me> ) ;
+    hpcom:content [ a hpcom:Content ;
+            hpcom:contentFile "https://harshp.com/code/content/research/publications/093-RT4RJ-RECITALS.html" ;
+            hpcom:contentFileFormat hpcom:formatHTML ] ;
+    hpcom:peer_reviewed true ;
+    hpcom:tag hptag:DPV,
+        hptag:GDPR,
+        hptag:SHACL,
+        hptag:semantic-web ;
+    schema:datePublished "2027-05-31T00:00:00"^^xsd:dateTime ;
+    schema:description "Ontology design patterns for a Compliance Manager and operationalised via SHACL constraints"@en ;
+    schema:name "From Legal Requirements to Executable Constraints: Semantic Modelling for Automated Compliance Assessment"@en ;
+    schema:publication <http://example.com/workshops/RT4RJ2026> ;
+    schema:url ""^^xsd:anyURI .
 
 <https://harshp.com/research/publications/drafts/001-Consent-Signal-User-Dialogue> a hpcom:DraftPaper,
         hpcom:FullPaper,
@@ -32549,9 +32569,6 @@ game:99 a hpcom:RenderedItem,
 <http://example.com/BertGordjin> a schema:Person ;
     schema:name "Bert Gordjin" .
 
-<http://example.com/BeyzaYaman> a schema:Person ;
-    schema:name "Beyza Yaman" .
-
 <http://example.com/BhaskarMitra> a schema:Person ;
     schema:name "Bhaskar Mitra" .
 
@@ -32659,9 +32676,6 @@ game:99 a hpcom:RenderedItem,
 
 <http://example.com/RoelDobbe> a schema:Person ;
     schema:name "Roel Dobbe" .
-
-<http://example.com/RuhiAnandFinn> a schema:Person ;
-    schema:name "Ruhi Anand Finn" .
 
 <http://example.com/SaieshaGowdar> a schema:Person ;
     schema:name "Saiesha Gowdar" .
@@ -32846,6 +32860,16 @@ game:99 a hpcom:RenderedItem,
     schema:startDate "2023-11-06T00:00:00"^^xsd:dateTime ;
     schema:url "https://iswc2023.semanticweb.org/"^^xsd:anyURI .
 
+<http://example.com/conferences/JURIX2026> a hpcom:ReviewingEvent,
+        schema:PublicationEvent ;
+    hpcom:event_type hpcom:Conference ;
+    schema:alternateName "JURIX" ;
+    schema:endDate "2026-12-10T00:00:00"^^xsd:dateTime ;
+    schema:location "Toulouse, France" ;
+    schema:name "International Conference on Legal Knowledge and Information Systems​"@en ;
+    schema:startDate "2026-12-08T00:00:00"^^xsd:dateTime ;
+    schema:url "https://www.irit.fr/jurix2026/"^^xsd:anyURI .
+
 <http://example.com/conferences/SEMANTiCS2025> a schema:PublicationEvent ;
     hpcom:event_type hpcom:Conference ;
     schema:alternateName "SEMANTiCS" ;
@@ -32928,6 +32952,17 @@ game:99 a hpcom:RenderedItem,
     schema:startDate "2025-09-03T00:00:00"^^xsd:dateTime ;
     schema:superEvent <http://example.com/conferences/SEMANTiCS2025> ;
     schema:url "https://w3id.org/nxdg/2025"^^xsd:anyURI .
+
+<http://example.com/workshops/RT4RJ2026> a hpcom:OrganisationEvent,
+        schema:PublicationEvent ;
+    hpcom:event_type hpcom:Workshop ;
+    schema:alternateName "RT4RJ" ;
+    schema:endDate "2026-12-08T00:00:00"^^xsd:dateTime ;
+    schema:location "Toulouse, France" ;
+    schema:name "Workshop on Regulatory Technology for Rights & Justice"@en ;
+    schema:startDate "2026-12-08T00:00:00"^^xsd:dateTime ;
+    schema:superEvent <http://example.com/conferences/JURIX2026> ;
+    schema:url "https://rt4rj.github.io/"^^xsd:anyURI .
 
 <http://example.com/workshops/SDS2026> a schema:PublicationEvent ;
     hpcom:event_type hpcom:Workshop ;
@@ -36149,6 +36184,9 @@ hptag:workshop a hpcom:RenderedItem,
 <http://example.com/AureliaTamoLarrieux> a schema:Person ;
     schema:name "Aurelia Tamò-Larrieux" .
 
+<http://example.com/BeyzaYaman> a schema:Person ;
+    schema:name "Beyza Yaman" .
+
 <http://example.com/CaoilfhionnNiDheorain> a schema:Person ;
     schema:name "Caoilfhionn Ní Dheoráin" .
 
@@ -36190,6 +36228,9 @@ hptag:workshop a hpcom:RenderedItem,
 
 <http://example.com/RobinBerjon> a schema:Person ;
     schema:name "Robin Berjon" .
+
+<http://example.com/RuhiAnandFinn> a schema:Person ;
+    schema:name "Ruhi Anand Finn" .
 
 <http://example.com/SebastianZimmeck> a schema:Person ;
     schema:name "Sebastian Zimmeck" .
@@ -36942,11 +36983,6 @@ hptag:GPC a hpcom:RenderedItem,
     schema:name "GPC"@en ;
     schema:url "https://harshp.com/tags/GPC"^^xsd:anyURI .
 
-hptag:SHACL a hpcom:RenderedItem,
-        hpcom:Tag ;
-    schema:name "SHACL"@en ;
-    schema:url "https://harshp.com/tags/SHACL"^^xsd:anyURI .
-
 hptag:apps a hpcom:RenderedItem,
         hpcom:Tag ;
     schema:name "apps" ;
@@ -37165,6 +37201,11 @@ hptag:ROPA a hpcom:RenderedItem,
         hpcom:Tag ;
     schema:name "Register of Processing Activities"@en ;
     schema:url "https://harshp.com/tags/ROPA"^^xsd:anyURI .
+
+hptag:SHACL a hpcom:RenderedItem,
+        hpcom:Tag ;
+    schema:name "SHACL"@en ;
+    schema:url "https://harshp.com/tags/SHACL"^^xsd:anyURI .
 
 hptag:academic a hpcom:RenderedItem,
         hpcom:Tag ;
@@ -37760,15 +37801,15 @@ list1:repeat a hpcom:RenderedItem,
     schema:identifier "repeat"@en ;
     schema:name "Repeat Playthroughs"@en .
 
-hptag:DPV a hpcom:RenderedItem,
-        hpcom:Tag ;
-    schema:name "DPV"@en ;
-    schema:url "https://harshp.com/tags/DPV"^^xsd:anyURI .
-
 list:cork a hpcom:RenderedItem,
         book:lists ;
     schema:identifier "cork"@en ;
     schema:name "Books in Cork"@en .
+
+hptag:DPV a hpcom:RenderedItem,
+        hpcom:Tag ;
+    schema:name "DPV"@en ;
+    schema:url "https://harshp.com/tags/DPV"^^xsd:anyURI .
 
 hptag:consent a hpcom:RenderedItem,
         hpcom:Tag ;
@@ -37780,14 +37821,14 @@ list:fantasy a hpcom:RenderedItem,
     schema:identifier "fantasy"@en ;
     schema:name "Fantastic Fantasy"@en .
 
+hpcom:Jinja2 a hpcom:Renderer ;
+    rdfs:label "Jinaj2"@en ;
+    rdfs:comment "Renders a view using Jinja2 to create HTML filese from a template"@en .
+
 hpcom:Workshop a hpcom:EventType ;
     rdfs:label "Workshop"@en ;
     rdfs:subClassOf schema:Event ;
     schema:name "Workshop"@en .
-
-hpcom:Jinja2 a hpcom:Renderer ;
-    rdfs:label "Jinaj2"@en ;
-    rdfs:comment "Renders a view using Jinja2 to create HTML filese from a template"@en .
 
 list:educational a hpcom:RenderedItem,
         book:lists ;
@@ -37825,15 +37866,15 @@ list:GiveAway a hpcom:RenderedItem,
     schema:identifier "books-give-away"@en ;
     schema:name "Books to give away"@en .
 
-hptag:GDPR a hpcom:RenderedItem,
-        hpcom:Tag ;
-    schema:name "GDPR"@en ;
-    schema:url "https://harshp.com/tags/GDPR"^^xsd:anyURI .
-
 hptag:blog a hpcom:RenderedItem,
         hpcom:Tag ;
     schema:name "blog" ;
     schema:url "https://harshp.com/tags/blog"^^xsd:anyURI .
+
+hptag:GDPR a hpcom:RenderedItem,
+        hpcom:Tag ;
+    schema:name "GDPR"@en ;
+    schema:url "https://harshp.com/tags/GDPR"^^xsd:anyURI .
 
 list:classics a hpcom:RenderedItem,
         book:lists ;
@@ -37845,11 +37886,11 @@ list:DublinLibrary a hpcom:RenderedItem,
     schema:identifier "DublinLibrary"@en ;
     schema:name "Dublin Library"@en .
 
-hpcom:FullPaper rdfs:subClassOf schema:ScholarlyArticle ;
-    schema:name "Full Paper"@en .
-
 hpcom:Windows a hpcom:Platform ;
     rdfs:label "Windows" .
+
+hpcom:FullPaper rdfs:subClassOf schema:ScholarlyArticle ;
+    schema:name "Full Paper"@en .
 
 <http://example.com/ADAPT> a schema:Project ;
     schema:endDate "2020-12-31T00:00:00"^^xsd:dateTime ;
@@ -37946,6 +37987,9 @@ hpcom:formatHTML a hpcom:FileFormat ;
     rdfs:label "formatHTML"@en ;
     rdfs:comment "Represents the HTML format for content"@en .
 
+hpcom:BookSciFi a hpcom:BookGenre ;
+    rdfs:label "sci-fi"@en .
+
 <https://harshp.com/me> a hpcom:RenderedItem,
         schema:BlogPosting,
         schema:Person ;
@@ -37975,9 +38019,6 @@ hpcom:formatHTML a hpcom:FileFormat ;
             schema:name "India" ] ;
     schema:url "https://harshp.com/me"^^xsd:anyURI ;
     schema:worksFor <https://www.dcu.ie/> .
-
-hpcom:BookSciFi a hpcom:BookGenre ;
-    rdfs:label "sci-fi"@en .
 
 hpcom:EBook a hpcom:BookMedium ;
     rdfs:label "💾digital"@en .

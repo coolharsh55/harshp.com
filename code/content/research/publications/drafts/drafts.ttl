@@ -260,7 +260,7 @@
     hpcom:peer_reviewed false .
 
 <https://harshp.com/research/publications/011-AI-Act-GPAI-Classification-Framework> a schema:ScholarlyArticle, hpcom:FullPaper, hpcom:DraftPaper, hpcom:RenderedItem ;
-    schema:name "Draft 011: Conference paper Open Mirror Mirror on the wall, is this GPAI model in the AI Act's Scope at all?: Necessary clarifications for establishing regulatory certainty and mitigating evasion"@en ;
+    schema:name "Draft 011: Mirror Mirror on the wall, is this GPAI model in the AI Act's Scope at all?: Necessary clarifications for establishing regulatory certainty and mitigating evasion"@en ;
     hpcom:author_lead ( <http://example.com/DickBlankvoort> <https://harshp.com/me> ) ;
     schema:description "A classification framework for GPAI models in scope of the AI Act"@en ;
     hpcom:tag hptag:AI-Act ;

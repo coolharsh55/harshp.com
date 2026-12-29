@@ -1049,3 +1049,22 @@
     schema:startDate "2026-09-27T00:00:00"^^xsd:dateTime ;
     schema:endDate "2026-10-01T00:00:00"^^xsd:dateTime ;
     schema:location "Freiburg, Germany" .
+
+<http://example.com/conferences/JURIX2026> a schema:PublicationEvent, hpcom:ReviewingEvent ;
+    hpcom:event_type hpcom:Conference ;
+    schema:name "International Conference on Legal Knowledge and Information Systems​"@en ;
+    schema:alternateName "JURIX" ;
+    schema:url "https://www.irit.fr/jurix2026/"^^xsd:anyURI ;
+    schema:startDate "2026-12-08T00:00:00"^^xsd:dateTime ;
+    schema:endDate "2026-12-10T00:00:00"^^xsd:dateTime ;
+    schema:location "Toulouse, France" .
+
+<http://example.com/workshops/RT4RJ2026> a schema:PublicationEvent, hpcom:OrganisationEvent ;
+    hpcom:event_type hpcom:Workshop ;
+    schema:name "Workshop on Regulatory Technology for Rights & Justice"@en ;
+    schema:alternateName "RT4RJ" ;
+    schema:url "https://rt4rj.github.io/"^^xsd:anyURI ;
+    schema:startDate "2026-12-08T00:00:00"^^xsd:dateTime ;
+    schema:endDate "2026-12-08T00:00:00"^^xsd:dateTime ;
+    schema:superEvent <http://example.com/conferences/JURIX2026> ;
+    schema:location "Toulouse, France" .
